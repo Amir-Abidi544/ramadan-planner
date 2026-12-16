@@ -1,0 +1,54 @@
+---
+import HeroSheet from '../../components/HeroSheet.astro';
+import InstallApp from '../../components/home/InstallApp';
+import Templates from '../../components/home/Templates.astro';
+import Today from '../../components/home/Today';
+import { ArrowDown, Check } from '../../components/ui/icons';
+import Wizard from '../../components/wizard/Wizard';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, t, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const d = t(lang);
+---
+
+<BaseLayout lang={lang} page="" title={d.meta.homeTitle} description={d.meta.homeDescription}>
+  <Today client:only="react" lang={lang} />
+
+  <section class="mx-auto grid max-w-6xl items-center gap-x-12 gap-y-10 px-4 pb-12 pt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:pb-16 md:pt-16">
+    <div>
+      <h1 class="text-4xl font-semibold text-ink md:text-5xl">{d.hero.title}</h1>
+      <p class="mt-4 max-w-xl text-lg text-muted">{d.hero.subtitle}</p>
+      <ul class="mt-6 grid gap-2 text-ink">
+        {d.hero.points.map((point) => (
+          <li class="flex items-start gap-2.5">
+            <Check size={18} className="mt-1 text-muted" />
+            <span>{point}</span>
+          </li>
+        ))}
+      </ul>
+      <a href="#planner" class="btn btn-primary mt-8">
+        {d.hero.start}
+        <ArrowDown />
+      </a>
+    </div>
+    <HeroSheet lang={lang} />
+  </section>
+
+  <Templates lang={lang} />
+
+  <section id="planner" aria-labelledby="wizard-title" class="mx-auto max-w-6xl px-4">
+    <h2 id="wizard-title" class="sr-only">
+      {d.wizard.title}
+    </h2>
+    <Wizard client:load lang={lang} />
+  </section>
+
+  <div class="pt-10">
+    <InstallApp client:load lang={lang} />
+  </div>
+</BaseLayout>

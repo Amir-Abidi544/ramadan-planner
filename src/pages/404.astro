@@ -1,0 +1,48 @@
+---
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource-variable/source-serif-4/wght.css';
+import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+import '../styles/global.css';
+import { Star } from '../components/ui/icons';
+import { LANGS, dir, t } from '../i18n';
+
+// One line per language: the message, then a link home in that language.
+const messages = {
+  fr: 'Cette page n’existe pas',
+  ar: 'هذه الصفحة غير موجودة',
+  en: 'This page does not exist',
+} as const;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 — Ramadan Planner</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body class="grid min-h-dvh place-items-center px-6 py-12">
+    <main class="w-full max-w-sm">
+      <a
+        href="/fr/"
+        class="flex items-center gap-2 font-serif text-lg font-semibold text-ink no-underline"
+      >
+        <Star size={24} className="text-teal" />
+        Ramadan Planner
+      </a>
+      <p class="tnum mt-10 font-serif text-5xl font-semibold text-ink">404</p>
+      <ul class="mt-8 grid divide-y divide-line border-y border-line">
+        {LANGS.map((l) => (
+          <li lang={l} dir={dir(l)} class="py-4">
+            <p class="text-ink">{messages[l]}</p>
+            <a href={`/${l}/`} hreflang={l} class="text-sm">
+              {t(l).nav.home} · {t(l).langNames[l]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </main>
+  </body>
+</html>

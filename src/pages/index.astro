@@ -1,0 +1,48 @@
+---
+import '../styles/global.css';
+import { DEFAULT_LANG, LANGS, t } from '../i18n';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ramadan Planner</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {LANGS.map((l) => (
+      <link rel="alternate" hreflang={l} href={`/${l}/`} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={`/${DEFAULT_LANG}/`} />
+    <script is:inline>
+      (function () {
+        const supported = ['fr', 'ar', 'en'];
+        const langs = navigator.languages || [navigator.language || ''];
+        let pick = 'fr';
+        for (let i = 0; i < langs.length; i++) {
+          const code = String(langs[i]).slice(0, 2).toLowerCase();
+          if (supported.indexOf(code) !== -1) {
+            pick = code;
+            break;
+          }
+        }
+        location.replace('/' + pick + '/' + location.hash);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=/fr/" />
+    </noscript>
+  </head>
+  <body class="grid min-h-dvh place-items-center">
+    <ul class="flex gap-4">
+      {LANGS.map((l) => (
+        <li>
+          <a href={`/${l}/`} lang={l} hreflang={l}>
+            {t(l).langNames[l]}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </body>
+</html>

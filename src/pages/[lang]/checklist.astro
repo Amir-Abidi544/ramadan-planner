@@ -1,0 +1,24 @@
+---
+import Checklist from '../../components/checklist/Checklist';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, t, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const d = t(lang);
+---
+
+<BaseLayout
+  lang={lang}
+  page="checklist"
+  title={`${d.meta.checklistTitle} — ${d.meta.siteName}`}
+  description={d.meta.checklistDescription}
+>
+  <div class="mx-auto max-w-2xl px-4 py-8">
+    <h1 class="text-3xl font-semibold">{d.checklist.title}</h1>
+    <Checklist client:only="react" lang={lang} />
+  </div>
+</BaseLayout>

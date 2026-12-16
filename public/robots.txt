@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramadan-planner.pages.dev/sitemap-index.xml

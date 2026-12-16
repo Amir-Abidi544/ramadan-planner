@@ -1,0 +1,96 @@
+{
+  "categories": [
+    {
+      "id": "prayer",
+      "label": "Prayer",
+      "items": [
+        {
+          "id": "prayer-on-time",
+          "label": "Pray each prayer on time"
+        },
+        {
+          "id": "prayer-tarawih",
+          "label": "Pray tarawih",
+          "ramadanOnly": true
+        },
+        {
+          "id": "prayer-adhkar",
+          "label": "Say the morning and evening remembrances"
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "label": "Quran",
+      "items": [
+        {
+          "id": "quran-plan",
+          "label": "Read according to my reading plan"
+        },
+        {
+          "id": "quran-meaning",
+          "label": "Read the meaning of a passage"
+        },
+        {
+          "id": "quran-memorize",
+          "label": "Memorise a short passage"
+        }
+      ]
+    },
+    {
+      "id": "charity",
+      "label": "Generosity",
+      "items": [
+        {
+          "id": "charity-give",
+          "label": "Give, even a little"
+        },
+        {
+          "id": "charity-meal",
+          "label": "Offer a meal or some dates"
+        },
+        {
+          "id": "charity-help",
+          "label": "Do someone a favour"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "items": [
+        {
+          "id": "family-iftar",
+          "label": "Break the fast together",
+          "ramadanOnly": true
+        },
+        {
+          "id": "family-story",
+          "label": "Share a story or a quiet moment"
+        },
+        {
+          "id": "family-call",
+          "label": "Call a relative"
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "label": "Character",
+      "items": [
+        {
+          "id": "character-words",
+          "label": "Keep my words gentle"
+        },
+        {
+          "id": "character-thanks",
+          "label": "Say thank you and smile"
+        },
+        {
+          "id": "character-patience",
+          "label": "Stay patient in a difficult moment"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+---
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource-variable/source-serif-4/wght.css';
+import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
+import '../styles/global.css';
+import plexArabic400 from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
+import plexArabic600 from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-600-normal.woff2?url';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import serifLatin from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
+import { Star } from '../components/ui/icons';
+import { REPO_URL, SITE_URL } from '../config';
+import { LANGS, dir, localizedPath, t, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  /** Page path without language, e.g. '' or 'privacy'. */
+  page: string;
+  title: string;
+  description: string;
+}
+
+const { lang, page, title, description } = Astro.props;
+const d = t(lang);
+const canonical = new URL(localizedPath(lang, page), SITE_URL).href;
+const ogLocale = { fr: 'fr_FR', ar: 'ar_AR', en: 'en_GB' } as const;
+const ogImage = new URL(`/og/og-${lang}.png`, SITE_URL).href;
+// Preload the fonts of the first screen (heading + body) to speed up the largest paint.
+const preloadFonts = lang === 'ar' ? [plexArabic600, plexArabic400] : [serifLatin, interLatin];
+const navLinks = [
+  { page: '', label: d.nav.home },
+  { page: 'checklist', label: d.nav.checklist },
+  { page: 'tasbeeh', label: d.nav.tasbeeh },
+];
+const footerLinks = [
+  { page: 'disclaimer', label: d.nav.disclaimer },
+  { page: 'privacy', label: d.nav.privacy },
+  { page: 'about', label: d.nav.about },
+];
+---
+
+<!doctype html>
+<html lang={lang} dir={dir(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {preloadFonts.map((href) => (
+      <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+    ))}
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => (
+      <link rel="alternate" hreflang={l} href={new URL(localizedPath(l, page), SITE_URL).href} />
+    ))}
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL(localizedPath('fr', page), SITE_URL).href}
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#faf7f2" />
+    <link rel="manifest" href={`/manifest-${lang}.webmanifest`} />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content={d.meta.siteName} />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="referrer" content="no-referrer" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={d.meta.siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    {LANGS.filter((l) => l !== lang).map((l) => (
+      <meta property="og:locale:alternate" content={ogLocale[l]} />
+    ))}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={d.meta.ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="min-h-dvh flex flex-col">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:start-3 focus:top-3 focus:z-50 btn btn-primary"
+    >
+      {d.nav.skip}
+    </a>
+
+    <header class="border-b border-line bg-paper/95">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-2 gap-y-2 px-4 py-3 sm:gap-x-3">
+        <a
+          href={localizedPath(lang)}
+          class="flex items-center gap-2 font-serif text-base font-semibold text-ink no-underline sm:text-lg"
+        >
+          <Star size={24} className="text-teal" />
+          {/* Narrow phones keep only the mark so the menu stays on one row. */}
+          <span class="max-[27.5rem]:sr-only">{d.meta.siteName}</span>
+        </a>
+        <nav aria-label={d.nav.mainNav} class="flex flex-wrap items-center gap-1">
+          {navLinks.map((l) => (
+            <a
+              href={localizedPath(lang, l.page)}
+              class:list={[
+                'btn btn-ghost min-h-10 px-1.5 text-sm sm:px-3',
+                // The logo already links home: hide the duplicate on small screens.
+                l.page === '' && 'max-sm:hidden',
+              ]}
+              aria-current={l.page === page ? 'page' : undefined}
+            >
+              {l.label}
+            </a>
+          ))}
+          <ul
+            class="ms-1 flex items-center gap-0.5 border-s border-line ps-1.5 sm:gap-1 sm:ps-2"
+            aria-label={d.nav.language}
+          >
+            {LANGS.map((l) => (
+              <li>
+                <a
+                  href={localizedPath(l, page)}
+                  hreflang={l}
+                  lang={l}
+                  data-lang-switch
+                  class:list={[
+                    'btn min-h-10 min-w-9 px-2 text-sm',
+                    // Phones only list the other languages; the page itself shows which one is active.
+                    l === lang ? 'bg-teal-soft text-teal-dark max-sm:hidden' : 'btn-ghost',
+                  ]}
+                  aria-current={l === lang ? 'true' : undefined}
+                >
+                  {l === 'ar' ? 'ع' : l.toUpperCase()}
+                  <span class="sr-only"> — {d.langNames[l]}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="flex-1" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="mt-16 border-t border-line bg-sand-soft/60">
+      <div class="mx-auto grid max-w-6xl gap-4 px-4 py-8 text-sm text-muted">
+        <p>{d.health}</p>
+        <p>{d.disclaimerShort}</p>
+        <nav aria-label={d.nav.footerNav}>
+          <ul class="flex flex-wrap gap-x-5 gap-y-2">
+            {footerLinks.map((l) => (
+              <li>
+                <a href={localizedPath(lang, l.page)}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <p>
+          {d.footer.madeWith}
+          {REPO_URL && (
+            <>
+              {' · '}
+              <a href={REPO_URL} rel="noopener">
+                {d.footer.source}
+              </a>
+            </>
+          )}
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Keep the plan (URL fragment) when switching language.
+      document.querySelectorAll<HTMLAnchorElement>('a[data-lang-switch]').forEach((a) => {
+        a.addEventListener('click', () => {
+          if (location.hash.startsWith('#p=')) a.hash = location.hash;
+        });
+      });
+
+      // Offline support for the installed app (production only: it would cache dev files).
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {
+            // The site works the same without it, only not offline.
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+---
+import { ArrowForward } from '../ui/icons';
+import { t, type Lang } from '../../i18n';
+import { getTemplate, TEMPLATE_IDS } from '../../lib/templates';
+import { planDays } from '../../lib/planSchema';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const d = t(lang).home;
+---
+
+<section aria-labelledby="templates-title" class="mx-auto max-w-6xl px-4 pb-10">
+  <h2 id="templates-title" class="text-2xl font-semibold">
+    {d.templatesTitle}
+  </h2>
+  <p class="mt-1 max-w-2xl text-muted">{d.templatesHint}</p>
+  <ul class="mt-5 grid gap-3 md:grid-cols-3">
+    {TEMPLATE_IDS.map((id) => {
+      const tpl = d.templates[id];
+      const days = planDays(getTemplate(id)!.plan);
+      return (
+        <li>
+          {/* The wizard reads #t=… and prefills itself; works without JavaScript as a plain link to the planner. */}
+          <a
+            href={`#t=${id}`}
+            class="card group flex h-full flex-col gap-2 p-5 text-ink no-underline transition-colors hover:border-teal focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-teal"
+          >
+            <span class="tnum text-sm text-muted">{tpl.meta}</span>
+            <span class="flex items-start justify-between gap-3">
+              <span class="font-serif text-lg font-semibold">{tpl.name}</span>
+              <span class="mt-1.5 shrink-0 text-muted transition-colors group-hover:text-teal">
+                <ArrowForward size={16} />
+              </span>
+            </span>
+            <span class="text-sm text-muted">{tpl.desc}</span>
+            {/* The length at a glance: rows of ten boxes, like the printed calendar. */}
+            <span aria-hidden="true" class="mt-auto grid w-fit grid-cols-10 gap-1 pt-3">
+              {Array.from({ length: days }, () => (
+                <span class="size-2.5 rounded-[2px] border border-ink/50" />
+              ))}
+            </span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</section>

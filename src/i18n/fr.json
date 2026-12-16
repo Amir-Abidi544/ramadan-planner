@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "siteName": "Ramadan Planner",
+    "homeTitle": "Ramadan Planner — un planning de Ramadan simple pour toute la famille",
+    "homeDescription": "Créez gratuitement un planning de Ramadan personnalisé : calendrier de 30 jours, plan de lecture du Coran, bonnes actions pour les enfants, PDF imprimable et checklist mobile. Rien n’est envoyé sur un serveur.",
+    "checklistTitle": "Ma checklist de Ramadan",
+    "checklistDescription": "Suivez votre planning de Ramadan jour après jour. La progression reste sur votre appareil.",
+    "ogImageAlt": "Ramadan Planner : calendrier de 30 jours avec cases à cocher",
+    "tasbeehTitle": "Compteur de tasbih",
+    "tasbeehDescription": "Un compteur de tasbih simple, avec des tours de 33, 99 ou 100. Il reste enregistré sur votre appareil, sans compte."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "checklist": "Checklist",
+    "disclaimer": "Avertissement",
+    "privacy": "Confidentialité",
+    "about": "Contenus et sources",
+    "language": "Langue",
+    "mainNav": "Navigation principale",
+    "footerNav": "Liens utiles",
+    "tasbeeh": "Tasbih"
+  },
+  "langNames": {
+    "fr": "Français",
+    "ar": "العربية",
+    "en": "English"
+  },
+  "hero": {
+    "title": "Un Ramadan bien organisé, pour vous et vos enfants",
+    "subtitle": "En quatre étapes, préparez un calendrier de 30 jours, un plan de lecture du Coran et de petites bonnes actions adaptées à l’âge de chaque enfant.",
+    "start": "Créer mon planning",
+    "points": [
+      "PDF A4 imprimable, lisible en noir et blanc",
+      "Checklist mobile qui garde votre progression",
+      "Gratuit, sans compte, rien n’est envoyé sur un serveur"
+    ],
+    "sample": "Exemple",
+    "sampleName": "Famille Ben Salah"
+  },
+  "home": {
+    "templatesTitle": "Ou partez d’un modèle",
+    "templatesHint": "Un appui suffit pour préremplir le planning. Vous ajoutez ensuite la date et pouvez tout modifier.",
+    "templates": {
+      "ramadan-quran": {
+        "name": "Ramadan avec le Coran",
+        "desc": "Une lecture complète du Coran, la prière à l’heure, le don et les bonnes paroles",
+        "meta": "30 jours"
+      },
+      "dhul-hijja": {
+        "name": "Les dix jours de Dhou al-Hijja",
+        "desc": "Prière, adhkar, méditation du Coran, don et un appel à un proche",
+        "meta": "10 jours"
+      },
+      "family-habits": {
+        "name": "Un mois de bonnes habitudes en famille",
+        "desc": "Histoires, gratitude, patience et entraide, avec une bonne action par enfant chaque jour",
+        "meta": "30 jours · en famille"
+      }
+    },
+    "today": {
+      "title": "Aujourd’hui",
+      "day": "Jour {n} sur {total}",
+      "left": "Reste à cocher",
+      "more": {
+        "one": "et {n} autre",
+        "other": "et {n} autres"
+      },
+      "open": "Ouvrir ma checklist",
+      "startsIn": {
+        "one": "Votre planning commence demain",
+        "other": "Votre planning commence dans {n} jours"
+      },
+      "tasbih": "Tasbih : {n}",
+      "tasbihOpen": "Ouvrir le compteur de tasbih"
+    },
+    "install": {
+      "title": "Sur votre téléphone",
+      "text": "Installez l’application : elle s’ouvre comme une app et la checklist et le tasbih fonctionnent sans internet.",
+      "button": "Installer l’application",
+      "ios": "Sur iPhone : touchez Partager, puis « Sur l’écran d’accueil »",
+      "other": "Dans le menu de votre navigateur, choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil »"
+    }
+  },
+  "wizard": {
+    "title": "Créer votre planning",
+    "stepOf": "Étape {n} sur {total}",
+    "steps": ["Pour qui ?", "Date de début", "Objectifs", "Aperçu"],
+    "next": "Continuer",
+    "back": "Retour",
+    "errorSummary": "Veuillez corriger les champs signalés",
+    "who": {
+      "legend": "Pour qui est ce planning ?",
+      "adult": "Pour moi",
+      "adultHint": "Un planning personnel pour un adulte",
+      "family": "Pour ma famille",
+      "familyHint": "Avec des bonnes actions pour chaque enfant",
+      "plannerName": "Nom affiché sur le planning (facultatif)",
+      "plannerNameHint": "Par exemple « Famille Ben Ali ». Il reste dans votre navigateur.",
+      "children": "Enfants",
+      "childrenHint": "Les prénoms restent dans votre navigateur. Âges acceptés : 4 à 14 ans.",
+      "childLabel": "Enfant {n}",
+      "childName": "Prénom",
+      "childAge": "Âge",
+      "addChild": "Ajouter un enfant",
+      "removeChild": "Retirer l’enfant {n}"
+    },
+    "date": {
+      "label": "Premier jour de Ramadan",
+      "hint": "Saisissez la date annoncée dans votre pays",
+      "moonNote": "La date officielle dépend de l’observation de la lune dans votre pays. Elle peut varier d’un jour : vous pourrez la modifier à tout moment.",
+      "range": "Du {start} au {end}",
+      "lastDayNote": "Le mois compte 29 ou 30 jours ; le 30e jour peut ne pas avoir lieu.",
+      "periodLegend": "Pour quelle période ?",
+      "periodRamadan": "Ramadan",
+      "periodRamadanHint": "30 jours à partir du premier jour de Ramadan",
+      "periodCustom": "Une autre période",
+      "periodCustomHint": "Par exemple les dix premiers jours de Dhou al-Hijja, ou un mois de bonnes habitudes",
+      "daysLabel": "Nombre de jours",
+      "daysHint": "De 7 à 40 jours",
+      "labelCustom": "Premier jour",
+      "hintCustom": "Choisissez le jour où vous commencez"
+    },
+    "goals": {
+      "legend": "Choisissez vos objectifs",
+      "hint": "Cochez ce qui vous convient. Mieux vaut peu d’objectifs tenus avec régularité.",
+      "quranOptions": "Plan de lecture du Coran",
+      "khatmas": "Nombre de lectures complètes",
+      "khatmaOption": {
+        "one": "1 lecture complète",
+        "other": "{n} lectures complètes"
+      },
+      "buffer": "Jours de réserve à la fin",
+      "bufferHint": "Ces jours restent libres pour rattraper un retard. 0 à 7 jours.",
+      "quranSummary": "{pages} pages par jour sur {days} jours, soit environ {perPrayer} pages après chaque prière"
+    },
+    "preview": {
+      "title": "Votre planning",
+      "for": "Planning de {name}",
+      "datesRange": "Du {start} au {end}",
+      "quranTitle": "Plan de lecture du Coran",
+      "quranLine": "Lectures complètes : {khatmas} · Pages par jour : {pages} · Jours de réserve : {buffer}",
+      "perPrayer": "Répartition par prière",
+      "calendarTitle": "Calendrier",
+      "childrenTitle": "Bonnes actions des enfants",
+      "goalsTitle": "Objectifs quotidiens",
+      "pdfLang": "Langue du PDF",
+      "download": "Télécharger le PDF",
+      "generating": "Préparation du PDF…",
+      "pdfError": "Le PDF n’a pas pu être créé. Veuillez réessayer.",
+      "pdfReady": "Le PDF a été téléchargé",
+      "openChecklist": "Ouvrir la checklist mobile",
+      "editPlan": "Modifier",
+      "shareTitle": "Lien de partage",
+      "shareHint": "Le lien contient vos choix. Il n’est enregistré nulle part.",
+      "includeNames": "Inclure les prénoms et le nom du planning dans le lien",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "shareLinkLabel": "Lien de partage"
+    }
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "nameRequired": "Indiquez un prénom",
+    "nameTooLong": "30 caractères maximum",
+    "plannerNameTooLong": "40 caractères maximum",
+    "ageRange": "Indiquez un âge entre 4 et 14 ans",
+    "childrenMin": "Ajoutez au moins un enfant",
+    "childrenMax": "8 enfants maximum",
+    "dateInvalid": "Indiquez une date valide",
+    "dateRange": "Indiquez une date entre 2024 et 2040",
+    "goalsMin": "Choisissez au moins un objectif",
+    "khatmas": "Choisissez 1, 2 ou 3 lectures",
+    "bufferRange": "Choisissez entre 0 et 7 jours",
+    "daysRange": "Choisissez entre 7 et 40 jours"
+  },
+  "calendar": {
+    "day": "Jour {n}",
+    "buffer": "Jour de réserve",
+    "noReading": "Lecture terminée",
+    "pages": "p. {from}–{to}",
+    "khatma": "lecture {n}",
+    "today": "Aujourd’hui"
+  },
+  "prayers": ["Fajr", "Dhuhr", "Asr", "Maghrib", "Icha"],
+  "ageGroups": {
+    "4-6": "4 à 6 ans",
+    "7-10": "7 à 10 ans",
+    "11-14": "11 à 14 ans"
+  },
+  "checklist": {
+    "title": "Ma checklist",
+    "empty": "Aucun planning trouvé sur cet appareil",
+    "create": "Créer un planning",
+    "dayPicker": "Choisir un jour",
+    "previous": "Jour précédent",
+    "next": "Jour suivant",
+    "progress": "{done} sur {total} cochés",
+    "monthProgress": "Mois : {done} sur {total}",
+    "before": "Ramadan commence le {date}. Vous pouvez déjà parcourir les jours.",
+    "after": "Le mois est terminé. Votre checklist reste consultable.",
+    "privacy": "Votre progression est enregistrée uniquement sur cet appareil",
+    "quranItem": "Coran : {range}",
+    "reset": "Effacer la progression de ce planning",
+    "resetConfirm": "Appuyez encore une fois pour confirmer",
+    "resetDone": "Progression effacée",
+    "storageUnavailable": "Votre navigateur ne permet pas d’enregistrer la progression (navigation privée ?).",
+    "beforeCustom": "Votre planning commence le {date}. Vous pouvez déjà parcourir les jours.",
+    "afterCustom": "La période est terminée. Votre checklist reste consultable.",
+    "totalProgress": "Total : {done} sur {total}",
+    "dayComplete": "Journée complète",
+    "note": "Note du jour",
+    "noteHint": "Privée, reste sur cet appareil. Elle est ajoutée au PDF si vous le téléchargez à nouveau."
+  },
+  "tasbeeh": {
+    "title": "Compteur de tasbih",
+    "intro": "Appuyez sur le cercle pour compter",
+    "tap": "Compter, {count}",
+    "of": "sur {target}",
+    "total": "Total : {n}",
+    "rounds": {
+      "one": "{n} tour terminé",
+      "other": "{n} tours terminés"
+    },
+    "roundDone": "Tour terminé",
+    "target": "Tour de",
+    "noTarget": "Sans limite",
+    "undo": "Retirer un",
+    "reset": "Remettre à zéro",
+    "resetConfirm": "Appuyez encore une fois pour remettre à zéro",
+    "resetDone": "Compteur remis à zéro",
+    "vibrate": "Vibrer à chaque appui",
+    "vibrateHint": "Sur les téléphones qui le permettent",
+    "label": "Ou écrivez le vôtre",
+    "labelHint": "Facultatif",
+    "presets": "Formules",
+    "privacy": "Votre compteur est enregistré uniquement sur cet appareil",
+    "settings": "Réglages"
+  },
+  "reminders": {
+    "title": "Rappels dans mon calendrier",
+    "intro": "Téléchargez un fichier de calendrier : votre téléphone vous rappellera chaque jour du planning, même quand le site est fermé. Rien n’est envoyé.",
+    "checklist": "Checklist du jour",
+    "tasbih": "Tasbih",
+    "at": "à",
+    "timeOf": "Heure du rappel : {name}",
+    "download": "Ajouter à mon calendrier",
+    "done": "Fichier téléchargé. Ouvrez-le pour ajouter les rappels",
+    "noneSelected": "Choisissez au moins un rappel",
+    "timeInvalid": "Indiquez une heure valide",
+    "help": "Sur iPhone, ouvrez le fichier puis touchez « Tout ajouter ». Sur Android, ouvrez-le avec Google Agenda.",
+    "eventChecklist": "Ma checklist du jour",
+    "eventChecklistDesc": "Cochez votre journée : {url}",
+    "eventTasbih": "Moment de tasbih",
+    "eventTasbihDesc": "Ouvrir le compteur : {url}",
+    "fileName": "rappels-planning.ics"
+  },
+  "health": "En cas de doute sur votre capacité à jeûner (maladie, grossesse, traitement…), parlez-en à un professionnel de santé.",
+  "disclaimerShort": "Cet outil aide à s’organiser. Il ne donne aucun avis religieux : pour toute question, adressez-vous à une personne de science de confiance.",
+  "pdf": {
+    "title": "Mon planning de Ramadan",
+    "familyTitle": "Planning de Ramadan — {name}",
+    "overview": "Vue d’ensemble",
+    "calendar": "Calendrier du mois",
+    "dayCol": "Jour",
+    "dateCol": "Date",
+    "quranCol": "Coran",
+    "tasksCol": "Objectifs",
+    "childTitle": "Bonnes actions · {name}",
+    "childAge": {
+      "one": "{age} an",
+      "other": "{age} ans"
+    },
+    "notes": "Notes",
+    "footer": "Créé avec Ramadan Planner · ramadan-planner.pages.dev",
+    "page": "Page {n}",
+    "titleCustom": {
+      "one": "Mon planning de {n} jour",
+      "other": "Mon planning de {n} jours"
+    },
+    "familyTitleCustom": "Planning — {name}",
+    "calendarCustom": "Calendrier",
+    "notesTitle": "Mes notes"
+  },
+  "pages": {
+    "disclaimer": {
+      "title": "Avertissement",
+      "description": "Ce que Ramadan Planner fait, et ce qu’il ne fait pas.",
+      "body": [
+        "Ramadan Planner est un outil d’organisation. Il aide à planifier des objectifs personnels et familiaux pendant le mois de Ramadan ou sur une autre période de votre choix.",
+        "Il ne donne aucun avis religieux (fatwa). Les objectifs proposés sont des suggestions d’organisation. Pour toute question religieuse, adressez-vous à une personne de science de confiance.",
+        "La date de début du Ramadan dépend de l’observation de la lune et des annonces officielles de votre pays. Elle est saisie par vous et n’est jamais calculée par le site.",
+        "Le site ne donne aucun conseil médical. En cas de doute sur votre capacité à jeûner (maladie, grossesse, traitement, âge…), parlez-en à un professionnel de santé.",
+        "Le plan de lecture se base sur un mushaf de 604 pages (édition de Médine). Si votre mushaf a une autre pagination, adaptez les numéros de page."
+      ]
+    },
+    "privacy": {
+      "title": "Confidentialité",
+      "description": "Aucune donnée personnelle n’est collectée.",
+      "body": [
+        "Ramadan Planner fonctionne entièrement dans votre navigateur. Il n’y a ni compte, ni base de données, ni serveur qui reçoit vos réponses.",
+        "Les prénoms des enfants, le nom du planning et vos choix restent sur votre appareil. Ils sont enregistrés dans le stockage local de votre navigateur (localStorage) pour retrouver votre checklist.",
+        "Le PDF est créé sur votre appareil. Il n’est envoyé nulle part.",
+        "Le compteur de tasbih et ce que vous y notez sont eux aussi enregistrés uniquement dans le stockage local de votre navigateur.",
+        "Les rappels sont un fichier de calendrier créé sur votre appareil. Votre application de calendrier les affiche ; le site ne sait pas si vous les ouvrez.",
+        "Notes du jour : elles restent dans le stockage local de votre navigateur et ne sont imprimées que dans le PDF que vous téléchargez. L’application installée garde une copie des pages du site sur votre appareil pour fonctionner hors connexion.",
+        "Le lien de partage contient vos choix après le signe « # ». Cette partie d’une adresse n’est jamais transmise au serveur. Par défaut, les prénoms et le nom du planning ne sont pas inclus.",
+        "Le site n’utilise ni cookies, ni outils de mesure d’audience, ni publicité. L’hébergeur (Cloudflare Pages) peut tenir des journaux techniques standards, comme tout hébergeur web.",
+        "Pour tout effacer, utilisez le bouton « Effacer la progression » de la checklist ou videz les données du site dans votre navigateur."
+      ]
+    },
+    "about": {
+      "title": "Contenus et sources",
+      "description": "Comment les textes du site sont choisis et vérifiés.",
+      "body": [
+        "Les objectifs et les bonnes actions proposés sont des idées simples d’organisation, rédigées sans jugement et sans comparaison entre les personnes.",
+        "Aucun verset du Coran, hadith ou invocation n’est retapé de mémoire. Ces textes ne sont publiés qu’après vérification, avec leur référence précise.",
+        "Le site ne calcule pas la date du Ramadan : elle dépend de l’observation de la lune dans chaque pays.",
+        "Une erreur ou une suggestion ? Le code source est ouvert : vous pouvez ouvrir un ticket sur le dépôt du projet."
+      ]
+    }
+  },
+  "footer": {
+    "madeWith": "Gratuit et open source. Aucune donnée n’est envoyée.",
+    "source": "Code source"
+  }
+}

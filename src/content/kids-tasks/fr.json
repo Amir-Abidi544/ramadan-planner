@@ -1,0 +1,157 @@
+{
+  "4-6": [
+    {
+      "id": "k4-table",
+      "label": "Aider à mettre la table de l’iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k4-thanks",
+      "label": "Dire merci à quelqu’un de la maison"
+    },
+    {
+      "id": "k4-toys",
+      "label": "Ranger ses jouets sans qu’on le demande"
+    },
+    {
+      "id": "k4-drawing",
+      "label": "Faire un dessin pour un proche"
+    },
+    {
+      "id": "k4-share",
+      "label": "Prêter un jouet"
+    },
+    {
+      "id": "k4-dates",
+      "label": "Distribuer les dattes à l’iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k4-plant",
+      "label": "Arroser une plante"
+    },
+    {
+      "id": "k4-story",
+      "label": "Écouter une histoire avec un parent"
+    },
+    {
+      "id": "k4-salam",
+      "label": "Dire salam en arrivant"
+    },
+    {
+      "id": "k4-hug",
+      "label": "Faire un câlin à un grand-parent ou l’appeler"
+    },
+    {
+      "id": "k4-coin",
+      "label": "Mettre une pièce dans la boîte de partage"
+    },
+    {
+      "id": "k4-help",
+      "label": "Aider un frère ou une sœur"
+    }
+  ],
+  "7-10": [
+    {
+      "id": "k7-iftar",
+      "label": "Préparer les dattes et l’eau de l’iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k7-note",
+      "label": "Écrire un petit mot gentil"
+    },
+    {
+      "id": "k7-read",
+      "label": "Lire une page avec un parent"
+    },
+    {
+      "id": "k7-room",
+      "label": "Ranger sa chambre"
+    },
+    {
+      "id": "k7-neighbor",
+      "label": "Apporter une assiette à un voisin avec un parent"
+    },
+    {
+      "id": "k7-dishes",
+      "label": "Aider à débarrasser après le repas"
+    },
+    {
+      "id": "k7-box",
+      "label": "Remplir la boîte de partage"
+    },
+    {
+      "id": "k7-call",
+      "label": "Appeler un grand-parent"
+    },
+    {
+      "id": "k7-patience",
+      "label": "Attendre son tour sans se fâcher"
+    },
+    {
+      "id": "k7-learn",
+      "label": "Apprendre quelque chose de nouveau sur le Ramadan",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k7-clothes",
+      "label": "Trier un vêtement à donner"
+    },
+    {
+      "id": "k7-teach",
+      "label": "Aider un plus petit à faire quelque chose"
+    }
+  ],
+  "11-14": [
+    {
+      "id": "k11-cook",
+      "label": "Préparer une partie de l’iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k11-read",
+      "label": "Lire une page du Coran"
+    },
+    {
+      "id": "k11-visit",
+      "label": "Rendre visite à un proche avec la famille"
+    },
+    {
+      "id": "k11-collect",
+      "label": "Organiser une petite collecte pour une association"
+    },
+    {
+      "id": "k11-tutor",
+      "label": "Aider un frère ou une sœur pour ses devoirs"
+    },
+    {
+      "id": "k11-screen",
+      "label": "Passer une soirée sans écran en famille"
+    },
+    {
+      "id": "k11-shopping",
+      "label": "Aider pour les courses"
+    },
+    {
+      "id": "k11-journal",
+      "label": "Écrire trois choses pour lesquelles dire merci"
+    },
+    {
+      "id": "k11-forgive",
+      "label": "Faire le premier pas après une dispute"
+    },
+    {
+      "id": "k11-elder",
+      "label": "Rendre service à une personne âgée"
+    },
+    {
+      "id": "k11-tidy",
+      "label": "Ranger un espace commun de la maison"
+    },
+    {
+      "id": "k11-meaning",
+      "label": "Lire le sens d’un passage avec un parent"
+    }
+  ]
+}

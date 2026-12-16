@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+playwright-report/
+test-results/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+arabic-proof.pdf
+docs/samples/

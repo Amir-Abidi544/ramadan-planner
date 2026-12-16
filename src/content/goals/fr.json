@@ -1,0 +1,96 @@
+{
+  "categories": [
+    {
+      "id": "prayer",
+      "label": "Prière",
+      "items": [
+        {
+          "id": "prayer-on-time",
+          "label": "Prier chaque prière à son heure"
+        },
+        {
+          "id": "prayer-tarawih",
+          "label": "Prier le tarawih",
+          "ramadanOnly": true
+        },
+        {
+          "id": "prayer-adhkar",
+          "label": "Dire les invocations du matin et du soir"
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "label": "Coran",
+      "items": [
+        {
+          "id": "quran-plan",
+          "label": "Lire selon mon plan de lecture"
+        },
+        {
+          "id": "quran-meaning",
+          "label": "Lire le sens d’un passage"
+        },
+        {
+          "id": "quran-memorize",
+          "label": "Mémoriser un court passage"
+        }
+      ]
+    },
+    {
+      "id": "charity",
+      "label": "Générosité",
+      "items": [
+        {
+          "id": "charity-give",
+          "label": "Donner, même un peu"
+        },
+        {
+          "id": "charity-meal",
+          "label": "Offrir un repas ou des dattes"
+        },
+        {
+          "id": "charity-help",
+          "label": "Rendre service à quelqu’un"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Famille",
+      "items": [
+        {
+          "id": "family-iftar",
+          "label": "Rompre le jeûne ensemble",
+          "ramadanOnly": true
+        },
+        {
+          "id": "family-story",
+          "label": "Partager une histoire ou un moment calme"
+        },
+        {
+          "id": "family-call",
+          "label": "Appeler un proche"
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "label": "Comportement",
+      "items": [
+        {
+          "id": "character-words",
+          "label": "Garder des paroles douces"
+        },
+        {
+          "id": "character-thanks",
+          "label": "Remercier et sourire"
+        },
+        {
+          "id": "character-patience",
+          "label": "Rester patient dans un moment difficile"
+        }
+      ]
+    }
+  ]
+}

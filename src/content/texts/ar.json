@@ -1,0 +1,92 @@
+{
+  "_comment": "Verses, hadith and duas: placeholder slots only. Never invent or retype one from memory. Replace `text` with a verified text, fill `sourceRef` (e.g. surah:ayah, collection and number), then set `verified` to true and remove `todo`. Unverified items are never displayed. Dhikr items are the short tasbih formulas offered as presets by the counter; they are not quotations and need no sourceRef (no reference is ever invented for them).",
+  "items": [
+    {
+      "id": "verse-1",
+      "type": "verse",
+      "text": "",
+      "sourceRef": "",
+      "verified": false,
+      "todo": "TODO: provide a verified verse and its reference"
+    },
+    {
+      "id": "hadith-1",
+      "type": "hadith",
+      "text": "",
+      "sourceRef": "",
+      "verified": false,
+      "todo": "TODO: provide a verified hadith and its reference"
+    },
+    {
+      "id": "dua-1",
+      "type": "dua",
+      "text": "",
+      "sourceRef": "",
+      "verified": false,
+      "todo": "TODO: provide a verified dua and its reference"
+    },
+    {
+      "id": "dhikr-subhanallah",
+      "type": "dhikr",
+      "text": "سبحان الله",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-alhamdulillah",
+      "type": "dhikr",
+      "text": "الحمد لله",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-allahuakbar",
+      "type": "dhikr",
+      "text": "الله أكبر",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-lailahaillallah",
+      "type": "dhikr",
+      "text": "لا إله إلا الله",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-astaghfirullah",
+      "type": "dhikr",
+      "text": "أستغفر الله",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-subhanallah-wabihamdih",
+      "type": "dhikr",
+      "text": "سبحان الله وبحمده",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-subhanallah-alazim",
+      "type": "dhikr",
+      "text": "سبحان الله العظيم",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-hawqala",
+      "type": "dhikr",
+      "text": "لا حول ولا قوة إلا بالله",
+      "sourceRef": "",
+      "verified": true
+    },
+    {
+      "id": "dhikr-salawat",
+      "type": "dhikr",
+      "text": "اللهم صلِّ على محمد",
+      "sourceRef": "",
+      "verified": true
+    }
+  ]
+}

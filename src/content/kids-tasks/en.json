@@ -1,0 +1,157 @@
+{
+  "4-6": [
+    {
+      "id": "k4-table",
+      "label": "Help set the table for iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k4-thanks",
+      "label": "Say thank you to someone at home"
+    },
+    {
+      "id": "k4-toys",
+      "label": "Tidy up toys without being asked"
+    },
+    {
+      "id": "k4-drawing",
+      "label": "Make a drawing for a loved one"
+    },
+    {
+      "id": "k4-share",
+      "label": "Lend a toy"
+    },
+    {
+      "id": "k4-dates",
+      "label": "Hand out the dates at iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k4-plant",
+      "label": "Water a plant"
+    },
+    {
+      "id": "k4-story",
+      "label": "Listen to a story with a parent"
+    },
+    {
+      "id": "k4-salam",
+      "label": "Say salam when arriving"
+    },
+    {
+      "id": "k4-hug",
+      "label": "Hug or call a grandparent"
+    },
+    {
+      "id": "k4-coin",
+      "label": "Put a coin in the sharing box"
+    },
+    {
+      "id": "k4-help",
+      "label": "Help a brother or sister"
+    }
+  ],
+  "7-10": [
+    {
+      "id": "k7-iftar",
+      "label": "Prepare the dates and water for iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k7-note",
+      "label": "Write a short kind note"
+    },
+    {
+      "id": "k7-read",
+      "label": "Read a page with a parent"
+    },
+    {
+      "id": "k7-room",
+      "label": "Tidy my room"
+    },
+    {
+      "id": "k7-neighbor",
+      "label": "Bring a plate to a neighbour with a parent"
+    },
+    {
+      "id": "k7-dishes",
+      "label": "Help clear the table after the meal"
+    },
+    {
+      "id": "k7-box",
+      "label": "Fill the sharing box"
+    },
+    {
+      "id": "k7-call",
+      "label": "Call a grandparent"
+    },
+    {
+      "id": "k7-patience",
+      "label": "Wait my turn without getting upset"
+    },
+    {
+      "id": "k7-learn",
+      "label": "Learn something new about Ramadan",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k7-clothes",
+      "label": "Pick a piece of clothing to give away"
+    },
+    {
+      "id": "k7-teach",
+      "label": "Help a younger child do something"
+    }
+  ],
+  "11-14": [
+    {
+      "id": "k11-cook",
+      "label": "Prepare part of iftar",
+      "ramadanOnly": true
+    },
+    {
+      "id": "k11-read",
+      "label": "Read a page of the Quran"
+    },
+    {
+      "id": "k11-visit",
+      "label": "Visit a relative with the family"
+    },
+    {
+      "id": "k11-collect",
+      "label": "Organise a small collection for a charity"
+    },
+    {
+      "id": "k11-tutor",
+      "label": "Help a brother or sister with homework"
+    },
+    {
+      "id": "k11-screen",
+      "label": "Spend a screen-free evening with the family"
+    },
+    {
+      "id": "k11-shopping",
+      "label": "Help with the shopping"
+    },
+    {
+      "id": "k11-journal",
+      "label": "Write down three things to be thankful for"
+    },
+    {
+      "id": "k11-forgive",
+      "label": "Take the first step after an argument"
+    },
+    {
+      "id": "k11-elder",
+      "label": "Help an elderly person"
+    },
+    {
+      "id": "k11-tidy",
+      "label": "Tidy a shared space at home"
+    },
+    {
+      "id": "k11-meaning",
+      "label": "Read the meaning of a passage with a parent"
+    }
+  ]
+}

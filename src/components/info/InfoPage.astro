@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { t, type Lang } from '../../i18n';
+
+interface Props {
+  lang: Lang;
+  page: 'disclaimer' | 'privacy' | 'about';
+}
+
+const { lang, page } = Astro.props;
+const d = t(lang);
+const content = d.pages[page];
+---
+
+<BaseLayout
+  lang={lang}
+  page={page}
+  title={`${content.title} — ${d.meta.siteName}`}
+  description={content.description}
+>
+  <article class="mx-auto max-w-2xl px-4 py-10">
+    <h1 class="text-3xl font-semibold">{content.title}</h1>
+    <div class="mt-6 grid gap-4 border-t border-line pt-6 text-lg">
+      {content.body.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </div>
+  </article>
+</BaseLayout>

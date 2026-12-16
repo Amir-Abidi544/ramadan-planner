@@ -1,0 +1,12 @@
+---
+import InfoPage from '../../components/info/InfoPage.astro';
+import { LANGS, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<InfoPage lang={lang} page="privacy" />

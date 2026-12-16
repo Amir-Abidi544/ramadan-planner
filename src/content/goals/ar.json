@@ -1,0 +1,96 @@
+{
+  "categories": [
+    {
+      "id": "prayer",
+      "label": "الصلاة",
+      "items": [
+        {
+          "id": "prayer-on-time",
+          "label": "أداء كل صلاة في وقتها"
+        },
+        {
+          "id": "prayer-tarawih",
+          "label": "صلاة التراويح",
+          "ramadanOnly": true
+        },
+        {
+          "id": "prayer-adhkar",
+          "label": "أذكار الصباح والمساء"
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "label": "القرآن",
+      "items": [
+        {
+          "id": "quran-plan",
+          "label": "القراءة حسب خطتي"
+        },
+        {
+          "id": "quran-meaning",
+          "label": "قراءة معنى مقطع"
+        },
+        {
+          "id": "quran-memorize",
+          "label": "حفظ مقطع قصير"
+        }
+      ]
+    },
+    {
+      "id": "charity",
+      "label": "العطاء",
+      "items": [
+        {
+          "id": "charity-give",
+          "label": "التصدّق ولو بالقليل"
+        },
+        {
+          "id": "charity-meal",
+          "label": "تقديم وجبة أو تمرات"
+        },
+        {
+          "id": "charity-help",
+          "label": "تقديم خدمة لشخص ما"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "label": "العائلة",
+      "items": [
+        {
+          "id": "family-iftar",
+          "label": "الإفطار معًا",
+          "ramadanOnly": true
+        },
+        {
+          "id": "family-story",
+          "label": "مشاركة قصة أو لحظة هادئة"
+        },
+        {
+          "id": "family-call",
+          "label": "الاتصال بأحد الأقارب"
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "label": "الأخلاق",
+      "items": [
+        {
+          "id": "character-words",
+          "label": "الحرص على الكلام الطيب"
+        },
+        {
+          "id": "character-thanks",
+          "label": "الشكر والابتسامة"
+        },
+        {
+          "id": "character-patience",
+          "label": "الصبر في لحظة صعبة"
+        }
+      ]
+    }
+  ]
+}

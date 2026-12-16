@@ -1,0 +1,25 @@
+---
+import Tasbeeh from '../../components/tasbeeh/Tasbeeh';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, t, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const d = t(lang);
+---
+
+<BaseLayout
+  lang={lang}
+  page="tasbeeh"
+  title={`${d.meta.tasbeehTitle} — ${d.meta.siteName}`}
+  description={d.meta.tasbeehDescription}
+>
+  <div class="mx-auto max-w-5xl px-4 py-8">
+    <h1 class="text-3xl font-semibold">{d.tasbeeh.title}</h1>
+    <p class="mt-2 text-muted">{d.tasbeeh.intro}</p>
+    <Tasbeeh client:only="react" lang={lang} />
+  </div>
+</BaseLayout>
