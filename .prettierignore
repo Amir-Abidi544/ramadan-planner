@@ -6,3 +6,6 @@ public/fonts
 playwright-report
 test-results
 docs/screenshots
+
+# Google Search Console verification: must stay exactly as Google gave it
+public/google*.html
