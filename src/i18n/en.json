@@ -305,7 +305,7 @@
         "Reminders are a calendar file created on your device. Your calendar app shows them; the site never knows whether you open them.",
         "Daily notes stay in your browser's local storage and are only printed in the PDF you download. The installed app keeps a copy of the site's pages on your device so it works offline.",
         "The share link stores your choices after the “#” sign. That part of an address is never sent to the server. By default, first names and the planner name are not included.",
-        "The site uses no cookies, no audience measurement and no advertising. The host (Cloudflare Pages) may keep standard technical logs, like any web host.",
+        "The site uses no cookies and no advertising. To know how many people use it, it counts visits with Cloudflare Web Analytics, without cookies and without anything that identifies you: only totals (page views, country, device type). Your answers, first names and progress are never sent. The host (Cloudflare Pages) may keep standard technical logs, like any web host.",
         "To erase everything, use the “Clear progress” button in the checklist or clear this site’s data in your browser."
       ]
     },

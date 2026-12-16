@@ -305,7 +305,7 @@
         "Les rappels sont un fichier de calendrier créé sur votre appareil. Votre application de calendrier les affiche ; le site ne sait pas si vous les ouvrez.",
         "Notes du jour : elles restent dans le stockage local de votre navigateur et ne sont imprimées que dans le PDF que vous téléchargez. L’application installée garde une copie des pages du site sur votre appareil pour fonctionner hors connexion.",
         "Le lien de partage contient vos choix après le signe « # ». Cette partie d’une adresse n’est jamais transmise au serveur. Par défaut, les prénoms et le nom du planning ne sont pas inclus.",
-        "Le site n’utilise ni cookies, ni outils de mesure d’audience, ni publicité. L’hébergeur (Cloudflare Pages) peut tenir des journaux techniques standards, comme tout hébergeur web.",
+        "Le site n’utilise ni cookies ni publicité. Pour savoir combien de personnes l’utilisent, il compte les visites avec Cloudflare Web Analytics, sans cookie et sans rien qui permette de vous identifier : seulement des totaux (pages vues, pays, type d’appareil). Vos réponses, les prénoms et votre progression ne sont jamais envoyés. L’hébergeur (Cloudflare Pages) peut tenir des journaux techniques standards, comme tout hébergeur web.",
         "Pour tout effacer, utilisez le bouton « Effacer la progression » de la checklist ou videz les données du site dans votre navigateur."
       ]
     },

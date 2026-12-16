@@ -142,8 +142,10 @@ marbuta, tanween), right-to-left order, digits inside Arabic sentences and punct
   `localStorage` on your device only; the PDF is generated on your device.
 - The share link stores your choices in the URL fragment (after `#`), which is never sent to the
   server. First names and the planner name are excluded unless you tick the box.
-- No cookies, no analytics, no advertising, no third-party requests. The host (Cloudflare Pages) may
-  keep standard technical logs, like any web host.
+- No cookies, no advertising. Visits are counted with [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/),
+  which is cookieless and reports only totals (page views, country, device type). It is the only third-party
+  request; your answers, first names and progress are never sent. The host (Cloudflare Pages) may keep
+  standard technical logs, like any web host.
 
 ## Content and sources policy
 
