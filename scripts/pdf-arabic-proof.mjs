@@ -33,7 +33,7 @@ const samples = [
   ['2. Digits inside Arabic', 'اليوم 12 من رمضان: اقرأ 21 صفحة'],
   ['3. Punctuation at the end', 'هل أنهيت القراءة اليوم؟ نعم، الحمد لله.'],
   ['4. Page range', 'القرآن: ص 43–63'],
-  ['5. Mixed Arabic + Latin', 'مخطط رمضان · ramadan-planner.pages.dev'],
+  ['5. Mixed Arabic + Latin', 'مخطط رمضان · hasanatplanner.pages.dev'],
   ['6. Lam-alif ligature and taa marbuta', 'لا إله · الصلاة · الزكاة · لأن'],
   ['7. Bold', 'أعمال الخير للأطفال'],
 ];

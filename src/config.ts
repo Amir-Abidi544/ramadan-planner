@@ -1,5 +1,5 @@
 /** Public URL of the deployed site (used for canonical URLs, Open Graph and the sitemap). */
-export const SITE_URL = 'https://ramadan-planner.pages.dev';
+export const SITE_URL = 'https://hasanatplanner.pages.dev';
 
 /**
  * Public source repository, shown in the footer when set.
