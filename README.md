@@ -135,45 +135,6 @@ marbuta, tanween), right-to-left order, digits inside Arabic sentences and punct
 - Known limitation: copying text _out_ of the Arabic PDF may lose the "لا" ligature letters; printing
   and on-screen reading are correct.
 
-## Deployment (Cloudflare Pages)
-
-The site is fully static. CI does not deploy; Cloudflare builds each push to `main` itself.
-
-1. **Create the GitHub repository** — on <https://github.com/new>, name it `ramadan-planner`, keep it
-   empty (no README, no license), then in PowerShell:
-
-   ```powershell
-   cd C:\Users\<you>\projects\ramadan-planner
-   git add .
-   git commit -m "feat: initial Ramadan Planner"
-   git remote add origin https://github.com/<your-user>/ramadan-planner.git
-   git push -u origin main
-   ```
-
-   Then set `REPO_URL` in `src/config.ts` so the footer links to the source code.
-
-2. **Create the Cloudflare Pages project** — sign in at <https://dash.cloudflare.com> (a free account
-   is enough), go to **Workers & Pages → Create → Pages → Connect to Git**, authorise GitHub and pick
-   the repository. Use these settings:
-
-   | Setting                | Value                                                 |
-   | ---------------------- | ----------------------------------------------------- |
-   | Project name           | `ramadan-planner` (gives `ramadan-planner.pages.dev`) |
-   | Production branch      | `main`                                                |
-   | Framework preset       | Astro                                                 |
-   | Build command          | `npm run build`                                       |
-   | Build output directory | `dist`                                                |
-   | Environment variable   | `NODE_VERSION` = `22`                                 |
-
-   Click **Save and Deploy**. Every push to `main` deploys; pull requests get preview URLs.
-
-3. **If the name `ramadan-planner` is taken** (or you add your own domain), change `SITE_URL` in
-   `src/config.ts` and the `Sitemap:` line in `public/robots.txt`, then push again.
-
-`public/_headers` sets a strict Content-Security-Policy (no third-party scripts, fonts or
-connections), `Referrer-Policy: no-referrer` and long caching for hashed assets. An end-to-end test
-generates a PDF under this exact policy.
-
 ## Privacy statement
 
 - No account, no database, no backend: the site is a set of static files.
